@@ -1,0 +1,10 @@
+# per-run files written next to the script
+amd-state.json
+amd-state.json.tmp
+amd-best.json
+amd-results.csv
+amd-summary.txt
+amd-autotune.log
+*.old
+.amd-miner-cmd.out
+__pycache__/
